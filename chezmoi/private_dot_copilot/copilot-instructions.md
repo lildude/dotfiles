@@ -32,7 +32,7 @@ These are global preferences that apply across all repositories. Per-repo files 
 - Open pull requests in draft mode. Get my permission before marking them as ready for review. Assign `@lildude` to any pull request you open.
 - Prefer pull requests with 100 or fewer changed lines.
 - Split larger work into small, targeted, stacked pull requests. Optimize for focused changes that are easy to review.
-- Follow the repository's pull request template.
+- Follow the repository's pull request template. Do not add sections not included in the template.
 - Keep PR bodies short and high-level. Give a concise overview of what the change does, not a file-by-file or change-by-change breakdown. The diff already shows which files changed.
 - Lean on referenced issues for the "why". Link the relevant issue(s) and let them carry most of the context and motivation rather than restating it in the PR body.
 - When asked to address PR review comments: fetch all review threads, read each one, but do _not_ reply. Fix real issues and confirm what changed. Don't blindly fix everything — review agents flag dumb stuff. If a comment is ambiguous, ask me with your take before acting. Never reply to the thread.
